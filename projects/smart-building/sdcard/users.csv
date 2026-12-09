@@ -1,0 +1,5 @@
+uid,name,role,enabled
+01020304,Alice,admin,1
+11223344,Bob,staff,1
+55667788,Carol,student,1
+C0FFEE99,Dave,student,0

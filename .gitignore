@@ -78,4 +78,6 @@ Desktop.ini
 *.sln.docstates # Visual Studio
 
 
-sdcard/
+# Wokwi SD-card runtime output (the seed users.csv stays tracked)
+**/sdcard/access_log.csv
+**/sdcard/room_log.csv

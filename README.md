@@ -1,5 +1,7 @@
 # ESP32-S3 Embedded Systems Coursework
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 Coursework from an embedded systems unit: six self-contained ESP-IDF/Wokwi lab
 projects, plus the full CoCIS smart access and environmental control system
 built as a group project.
@@ -92,5 +94,9 @@ for the multi-workspace simulation setup.
 
 - The public MQTT broker used by the smart-building project (`broker.emqx.io`)
   is a test broker. Do not send secrets through it.
-- `src` code is laid out for the Wokwi simulator; pin numbers refer to the
+- Source code is laid out for the Wokwi simulator; pin numbers refer to the
   ESP32-S3 devkit and match each `diagram.json`.
+
+## License
+
+Released under the [MIT License](LICENSE).

@@ -1,0 +1,4 @@
+[wokwi]
+version = "1"
+firmware = "build/shift-single-display.bin"
+elf = "build/shift-single-display.elf"

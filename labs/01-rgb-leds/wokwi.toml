@@ -1,0 +1,5 @@
+[wokwi]
+version = 1
+firmware = "build/rgbs.bin"
+elf = "build/rgbs.elf"
+target = "esp32s3"

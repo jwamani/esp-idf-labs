@@ -3,7 +3,7 @@
 #define WIFI_SSID "Wokwi-GUEST"
 #define WIFI_PASSWORD ""
 
-#define MQTT_BROKER_URI "mqtt://192.168.1.4:1883"
+#define MQTT_BROKER_URI "mqtt://broker.emqx.io:1883" // public test broker; swap for your own if preferred
 
 // topics (rooms/<id>/status and rooms/<id>/online go through net_start)
 #define TOPIC_ROOMS_BASE "cocis-g1/rooms"          // rooms/<id>/status|alert|online -> hub

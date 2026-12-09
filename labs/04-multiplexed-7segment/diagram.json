@@ -1,0 +1,87 @@
+{
+	"version": 1,
+	"author": "Wamani Joshua",
+	"editor": "wokwi",
+	"parts": [
+		{
+			"type": "board-esp32-s3-devkitc-1",
+			"id": "esp",
+			"top": -76.98,
+			"left": 148.57,
+			"attrs": {}
+		},
+		{
+			"type": "wokwi-7segment",
+			"id": "sevseg1",
+			"top": 130.62,
+			"left": -181.28,
+			"attrs": { "digits": "4" }
+		},
+		{
+			"type": "wokwi-74hc595",
+			"id": "sr1",
+			"top": 27.6,
+			"left": -23.36,
+			"attrs": {}
+		},
+		{
+			"type": "wokwi-vcc",
+			"id": "vcc1",
+			"top": 250.36,
+			"left": -163.2,
+			"attrs": {}
+		},
+		{
+			"type": "wokwi-vcc",
+			"id": "vcc2",
+			"top": -95.24,
+			"left": 28.8,
+			"attrs": {}
+		},
+		{
+			"type": "wokwi-gnd",
+			"id": "gnd1",
+			"top": -86.4,
+			"left": -29.4,
+			"attrs": {}
+		}
+	],
+	"connections": [
+		["esp:TX", "$serialMonitor:RX", "", []],
+		["esp:RX", "$serialMonitor:TX", "", []],
+		["sr1:DS", "esp:4", "green", ["v0"]],
+		["sr1:STCP", "esp:6", "green", ["v0"]],
+		["sr1:SHCP", "esp:7", "green", ["v0"]],
+		["sr1:Q0", "sevseg1:A", "green", ["v-56.4", "h-96", "v182.4"]],
+		["sr1:Q1", "sevseg1:B", "green", ["v19.2", "h9.6"]],
+		[
+			"sr1:Q2",
+			"sevseg1:C",
+			"green",
+			["v57.6", "h76.8", "v115.2", "h-153.6"]
+		],
+		["sr1:Q3", "sevseg1:D", "green", ["v48", "h86.4", "v134.4", "h-192"]],
+		[
+			"sr1:Q4",
+			"sevseg1:E",
+			"green",
+			["v38.4", "h86.4", "v153.6", "h-211.21"]
+		],
+		["sevseg1:F", "sr1:Q5", "green", ["v-48", "h67.2"]],
+		[
+			"sr1:Q6",
+			"sevseg1:G",
+			"green",
+			["v28.8", "h28.8", "v134.4", "h-134.4"]
+		],
+		["sr1:VCC", "esp:5V", "red", ["v-37.2", "h134.4", "v76.8"]],
+		["sevseg1:DIG1", "esp:11", "green", ["v0"]],
+		["sevseg1:DIG2", "esp:10", "green", ["v0"]],
+		["sevseg1:DIG3", "esp:13", "green", ["v0"]],
+		["sevseg1:DIG4", "esp:14", "green", ["v8.76", "h96", "v-76.8"]],
+		["sevseg1:COM", "vcc1:VCC", "green", ["v0"]],
+		["sr1:MR", "vcc2:VCC", "green", ["v-94.8"]],
+		["sr1:OE", "gnd1:GND", "green", ["v0"]]
+	],
+	"dependencies": {}
+}

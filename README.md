@@ -97,6 +97,14 @@ for the multi-workspace simulation setup.
 - Source code is laid out for the Wokwi simulator; pin numbers refer to the
   ESP32-S3 devkit and match each `diagram.json`.
 
+## Contributors
+
+- [Wamani Joshua (@jwamani)](https://github.com/jwamani)
+- [Precious Namugerwa (@p2k3)](https://github.com/p2k3)
+- [Namutebi Sulaina Luwambya (@Sueeeee21)](https://github.com/Sueeeee21)
+- [Benjamin Mungi (@Benjamin-Mungi)](https://github.com/Benjamin-Mungi)
+- [Esther Mutoni (@esthermutoni)](https://github.com/esthermutoni)
+
 ## License
 
 Released under the [MIT License](LICENSE).
